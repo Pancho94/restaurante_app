@@ -1,4 +1,4 @@
-# Sistema de gestión de la Cevichería El Pelícano
+# Sistema de gestión de la Cevichería El Antonio
 
 *Estudiante:* Antonio Francisco Pozo Zambrano
 SEGUNDO SEMESTRE EN LINEA " D"
